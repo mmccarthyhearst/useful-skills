@@ -1,0 +1,42 @@
+[submodule "anthropics-skills"]
+	path = anthropics-skills
+	url = https://github.com/anthropics/skills.git
+[submodule "dimillian-skills"]
+	path = dimillian-skills
+	url = https://github.com/Dimillian/Skills.git
+[submodule "agent-skills-context-engineering"]
+	path = agent-skills-context-engineering
+	url = https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering.git
+[submodule "product-manager-skills"]
+	path = product-manager-skills
+	url = https://github.com/deanpeters/Product-Manager-Skills.git
+[submodule "model-hierarchy-skill"]
+	path = model-hierarchy-skill
+	url = https://github.com/zscole/model-hierarchy-skill.git
+[submodule "last30days-skill"]
+	path = last30days-skill
+	url = https://github.com/mvanhorn/last30days-skill.git
+[submodule "xcode-build-skill"]
+	path = xcode-build-skill
+	url = https://github.com/pzep1/xcode-build-skill.git
+[submodule "obsidian-agent-skill"]
+	path = obsidian-agent-skill
+	url = https://github.com/eugenepyvovarov/obsidian-agent-skill.git
+[submodule "homeassistant-skill"]
+	path = homeassistant-skill
+	url = https://github.com/komal-SkyNET/claude-skill-homeassistant.git
+[submodule "ui-skills"]
+	path = ui-skills
+	url = https://github.com/ibelick/ui-skills.git
+[submodule "marketing-skills"]
+	path = marketing-skills
+	url = https://github.com/coreyhaines31/marketingskills.git
+[submodule "superpowers-skills"]
+	path = superpowers-skills
+	url = https://github.com/obra/superpowers.git
+[submodule "shaping-skills"]
+	path = shaping-skills
+	url = https://github.com/rjs/shaping-skills.git
+[submodule "destructive-command-guard-skill"]
+	path = destructive-command-guard-skill
+	url = https://github.com/Dicklesworthstone/destructive_command_guard.git
