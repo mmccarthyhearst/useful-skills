@@ -23,6 +23,7 @@ Each submodule is a repository containing `SKILL.md` files (or a `skills/` direc
 | [rjs/shaping-skills](https://github.com/rjs/shaping-skills) | Skills for Shape Up methodology (shaping, breadboarding, etc.) |
 | [Dicklesworthstone/destructive_command_guard](https://github.com/Dicklesworthstone/destructive_command_guard) | Safety skill guarding against destructive shell commands |
 | [bentossell/visualise](https://github.com/bentossell/visualise) | Skill for generating visual diagrams and visualizations |
+| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 177 persona-based skills across engineering, product, marketing, C-suite, regulatory/compliance, and more |
 
 ## Local Skills
 

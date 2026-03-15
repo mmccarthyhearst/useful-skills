@@ -43,3 +43,6 @@
 [submodule "visualise-skill"]
 	path = visualise-skill
 	url = https://github.com/bentossell/visualise.git
+[submodule "alirezarezvani-claude-skills"]
+	path = alirezarezvani-claude-skills
+	url = https://github.com/alirezarezvani/claude-skills.git
