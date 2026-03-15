@@ -55,23 +55,23 @@ Before launching research, discuss keywords with the PM. The same problem has mu
 ---
 ## Phase 2: Research
 ### Execution
-Write each research stream to standalone markdown files. This ensures future sessions can reference structured research instead of re-doing it.
+Write each research stream to standalone markdown files under `./shaping/research/`. This ensures future sessions can reference structured research instead of re-doing it. Create the `./shaping/` folder if it doesn't exist.
 **Only run streams that are available.** If a stream requires internal tool access you don't have, skip it. If the PM pastes in raw context (e.g., customer quotes, support ticket summaries, internal docs) as a substitute, incorporate that into the relevant research file.
 | Stream | Output file | Requires |
 |---------|--------------|----------|
-| Competitors | `research/{platform-name}.md` per platform + `research/best-practices.md` synthesis | Web access only |
-| Call transcripts | `research/call-evidence.md` — attributed quotes, call links, keyword hit counts | Call recording tool (e.g., Gong) |
-| CRM notes | `research/crm-evidence.md` — deal sizes, stage breakdown, attributed notes | CRM tool (e.g., Salesforce) |
-| Support tickets | `research/support-evidence.md` — ticket themes, volumes, customer pain patterns | Support tool (e.g., Zendesk) |
-| Meeting transcripts | `research/transcript-evidence.md` — closed questions, prior decisions with sources | Meeting notes tool |
-| System audit | `research/system-audit.md` — existing code, data models, what's reusable | Codebase access |
+| Competitors | `./shaping/research/{platform-name}.md` per platform + `./shaping/research/best-practices.md` synthesis | Web access only |
+| Call transcripts | `./shaping/research/call-evidence.md` — attributed quotes, call links, keyword hit counts | Call recording tool (e.g., Gong) |
+| CRM notes | `./shaping/research/crm-evidence.md` — deal sizes, stage breakdown, attributed notes | CRM tool (e.g., Salesforce) |
+| Support tickets | `./shaping/research/support-evidence.md` — ticket themes, volumes, customer pain patterns | Support tool (e.g., Zendesk) |
+| Meeting transcripts | `./shaping/research/transcript-evidence.md` — closed questions, prior decisions with sources | Meeting notes tool |
+| System audit | `./shaping/research/system-audit.md` — existing code, data models, what's reusable | Codebase access |
 #### Competitors
 How do others solve this job to be done?
 - Launch one agent per platform in parallel (6-10 agents) if your tool supports background agents
 - Each agent: 3-5 web searches + 2-4 page fetches
 - Give each agent the framing from Phase 1 so they search with the right lens
-- Each agent writes `research/{platform-name}.md`
-- After all complete, synthesize into `research/best-practices.md`: patterns, anti-patterns, how they handle our open questions
+- Each agent writes `./shaping/research/{platform-name}.md`
+- After all complete, synthesize into `./shaping/research/best-practices.md`: patterns, anti-patterns, how they handle our open questions
 **Gotcha:** Review sites (G2, GetApp, Capterra) often block automated fetching. Use search result summaries as fallback.
 #### Customer evidence
 Search call transcripts and CRM notes using the agreed keywords from Phase 1. For each piece of evidence, attribute it: who said it, what deal stage, how large the account. Quantity matters — "12 enterprise prospects asked for this in Q4" is stronger than "customers want this."
@@ -109,8 +109,9 @@ This is conversational, not template-driven. The shape emerges from iterating wi
 6. **Track open questions** — things we need customer input or internal alignment on.
 ### When multiple shapes emerge
 Sometimes the conversation naturally produces 2-3 distinct approaches. When that happens, capture them with a lightweight comparison table showing trade-offs, complexity, and which customer segments each serves best.
-### Spec format
-Write locally to `spec-draft.md` in the project folder. Keep it tight — 20 lines max for context, ideally less. Readable in 2 minutes.
+---
+## Spec Format
+Write to `./shaping/spec-draft.md`. Keep it tight — 20 lines max for context, ideally less. Readable in 2 minutes.
 # [Feature Name]
 ## Context
 [High-level context. ≤20 lines. Problem statement, why now, who it's for.]
@@ -131,6 +132,7 @@ Write locally to `spec-draft.md` in the project folder. Keep it tight — 20 lin
 - If this is a small bet or quality-of-life fix → compress all three phases into a single conversation
 ---
 ## What Comes Next (After Shaping)
+After delivering the spec, always recommend a specific next step with a brief rationale — don't just present the table. Example: "Given you still have two open questions about the data model, I'd recommend a prototype before committing to build."
 | Next step | When |
 |-----------|------|
 | Build a prototype | Validate the shape with customers before committing engineering resources |
