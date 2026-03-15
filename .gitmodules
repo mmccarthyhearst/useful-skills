@@ -40,3 +40,6 @@
 [submodule "destructive-command-guard-skill"]
 	path = destructive-command-guard-skill
 	url = https://github.com/Dicklesworthstone/destructive_command_guard.git
+[submodule "visualise-skill"]
+	path = visualise-skill
+	url = https://github.com/bentossell/visualise.git

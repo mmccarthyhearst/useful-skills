@@ -22,6 +22,7 @@ Each submodule is a repository containing `SKILL.md` files (or a `skills/` direc
 | [obra/superpowers](https://github.com/obra/superpowers) | General-purpose agent skills collection |
 | [rjs/shaping-skills](https://github.com/rjs/shaping-skills) | Skills for Shape Up methodology (shaping, breadboarding, etc.) |
 | [Dicklesworthstone/destructive_command_guard](https://github.com/Dicklesworthstone/destructive_command_guard) | Safety skill guarding against destructive shell commands |
+| [bentossell/visualise](https://github.com/bentossell/visualise) | Skill for generating visual diagrams and visualizations |
 
 ## Usage
 
