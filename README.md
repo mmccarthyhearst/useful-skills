@@ -24,6 +24,14 @@ Each submodule is a repository containing `SKILL.md` files (or a `skills/` direc
 | [Dicklesworthstone/destructive_command_guard](https://github.com/Dicklesworthstone/destructive_command_guard) | Safety skill guarding against destructive shell commands |
 | [bentossell/visualise](https://github.com/bentossell/visualise) | Skill for generating visual diagrams and visualizations |
 
+## Local Skills
+
+Skills tracked directly in this repo (not submodules) live in `local-skills/`. Each skill follows the standard `skill-name/SKILL.md` structure.
+
+| Skill | Description |
+|-------|-------------|
+| [product-shaping](local-skills/product-shaping/SKILL.md) | Three-phase workflow for turning a product idea into a validated spec — problem framing, research, and shaping |
+
 ## Usage
 
 Clone with submodules:
