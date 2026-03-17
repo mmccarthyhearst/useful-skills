@@ -57,6 +57,7 @@ Each submodule is a repository containing `SKILL.md` files (or a `skills/` direc
 | Submodule folder | Repo | Description |
 |-----------------|------|-------------|
 | `alirezarezvani-claude-skills` | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 177 persona-based skills across engineering, product, marketing, C-suite, regulatory/compliance, and more — see repo README for the full skill index organized by domain folder |
+| `gstack-skills` | [garrytan/gstack](https://github.com/garrytan/gstack) | Multi-specialist workflow system (plan, review, QA, ship, retro, and more) — each skill has its own folder; see repo README |
 
 ---
 

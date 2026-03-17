@@ -46,3 +46,6 @@
 [submodule "alirezarezvani-claude-skills"]
 	path = alirezarezvani-claude-skills
 	url = https://github.com/alirezarezvani/claude-skills.git
+[submodule "gstack-skills"]
+	path = gstack-skills
+	url = https://github.com/garrytan/gstack.git
