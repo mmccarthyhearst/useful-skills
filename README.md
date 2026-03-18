@@ -141,6 +141,7 @@ _Skills in this collection follow the open SKILL.md standard and are broadly com
 | Submodule folder | Repo | Description |
 |-----------------|------|-------------|
 | `marketing-skills` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Marketing skills (CRO, copywriting, SEO audit, and more) |
+| `stop-slop-skill` | [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) | Removes AI writing patterns from prose — catches filler phrases, structural clichés, passive voice, and other tells before publication |
 
 ### Media & Content
 | Submodule folder | Repo | Description |

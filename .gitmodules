@@ -97,3 +97,6 @@
 [submodule "evals-skills"]
 	path = evals-skills
 	url = https://github.com/hamelsmu/evals-skills
+[submodule "stop-slop-skill"]
+	path = stop-slop-skill
+	url = https://github.com/hardikpandya/stop-slop
