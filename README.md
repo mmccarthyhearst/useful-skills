@@ -1,10 +1,10 @@
-# Claude Skills Collection
+# AI Skills Collection
 
-This is a curated library of **skills** — add-ons that extend what Claude can do — collected for use by Hearst employees and teams across the company's subsidiaries. Skills give Claude specialized knowledge and structured workflows for specific tasks: drafting contracts, analyzing financial data, producing editorial content, working with health records, and much more.
+This is a curated library of **skills** — add-ons that give AI tools specialized knowledge and structured workflows for specific tasks — collected for use by Hearst employees and teams across the company's subsidiaries. Skills can help with drafting contracts, analyzing financial data, producing editorial content, working with health records, and much more.
 
 ## What is a skill?
 
-A skill is a set of instructions — packaged as a plain-text `SKILL.md` file — that teaches an AI tool how to handle a particular type of work consistently. Once installed, you invoke a skill by name in a conversation and the AI follows its specialized workflow. The `SKILL.md` format is an open standard recognized by both Claude and ChatGPT Enterprise, so the skills in this repo work with either tool. Skills are community-built and open-source; this repo collects the ones most likely to be useful across Hearst's business units.
+A skill is a set of instructions — packaged as a plain-text `SKILL.md` file — that teaches an AI tool how to handle a particular type of work consistently. Once installed, the AI can apply a skill automatically when it's relevant, or you can invoke it by name. The `SKILL.md` format is an open standard supported by Claude (Code and Desktop), ChatGPT Enterprise, and other AI tools, so the skills in this repo are broadly compatible. Skills are community-built and open-source; this repo collects the ones most likely to be useful across Hearst's business units.
 
 ## Navigating this README
 
