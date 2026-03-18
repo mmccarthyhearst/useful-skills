@@ -4,7 +4,7 @@ This is a curated library of **skills** — add-ons that extend what Claude can 
 
 ## What is a skill?
 
-A skill is a set of instructions you install into your Claude tool that teaches it how to handle a particular type of work. Once installed, you can invoke a skill by name in a conversation and Claude will follow its specialized workflow. Skills are community-built and open-source; this repo collects the ones most likely to be useful across Hearst's business units.
+A skill is a set of instructions — packaged as a plain-text `SKILL.md` file — that teaches an AI tool how to handle a particular type of work consistently. Once installed, you invoke a skill by name in a conversation and the AI follows its specialized workflow. The `SKILL.md` format is an open standard recognized by both Claude and ChatGPT Enterprise, so the skills in this repo work with either tool. Skills are community-built and open-source; this repo collects the ones most likely to be useful across Hearst's business units.
 
 ## Navigating this README
 
@@ -12,7 +12,9 @@ A skill is a set of instructions you install into your Claude tool that teaches 
 
 **If you want to browse everything**, the [Submodules](#submodules) section has the full catalog organized by functional category, with a one-line description of each skill collection.
 
-## Installing skills on your computer
+## Installing skills
+
+### Claude Code and Claude Desktop
 
 Once you have this repository cloned locally, installing a skill takes one command. Copy the skill folder you want into Claude's skills directory:
 
@@ -33,6 +35,42 @@ cp -r journalism-skills/journalism ~/.claude/skills/
 Some submodules contain a single skill at their root (no subfolder needed) — for those, copy the whole submodule folder. Check each submodule's own README if you're unsure of the folder structure.
 
 After copying, restart Claude or reload skills for the change to take effect. For the full official guide, see the [Claude skills documentation](https://docs.claude.com).
+
+### ChatGPT Enterprise
+
+ChatGPT Enterprise (and Edu, Business, Healthcare, and Teachers plans) supports the same `SKILL.md` open standard, so these skills can be uploaded and used in ChatGPT directly. Note that **skills are turned off by default** in Enterprise and Edu workspaces — a workspace admin must enable them first (see Admin setup below).
+
+**To access the Skills page:**
+
+Click your **profile icon** in the bottom-left of ChatGPT, then select **Skills** from the pop-up menu. Here you can see skills that are Installed, Created by you, and Shared with you.
+
+**To upload a skill from this repo:**
+
+1. On the Skills page, click **New skill**.
+2. Select **Upload from your computer**.
+3. Upload the `SKILL.md` file from the skill folder you want (along with any supporting files included in that folder).
+4. Give the skill a name and description — ChatGPT uses these to recognize when the skill is relevant to a conversation and apply it automatically.
+
+**Using an installed skill:**
+
+Once installed, ChatGPT will automatically apply a skill when it's helpful — you don't need to invoke it explicitly. You can also install skills your colleagues have shared by going to the **Shared with you** tab, hovering over a skill, clicking the menu icon, and selecting **Install**.
+
+**To share a skill with your team:**
+
+1. On the Skills page, hover over the skill you want to share and click the menu icon.
+2. Select **Share**.
+3. Search for people or groups in your workspace, or copy the link to share directly. You can set access permissions to control who can see and use the skill.
+
+**Admin setup (for workspace admins):**
+
+Skills are off by default for Enterprise workspaces. In your **Permissions & roles** settings, enable:
+- **Enable skills** — allows members to create and use skills
+- **Enable skills publishing** — allows members to share skills across the workspace
+- **Enable skills installing** — allows admins to push skills to all members automatically
+
+By default, data shared with a skill is not used to train OpenAI's models on ChatGPT business plans. Enterprise admins can also access audit logs (when skills are created, shared, updated, or installed) via the Compliance API Logs Platform.
+
+For full details, see the [ChatGPT skills documentation](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 
 ---
 
@@ -208,8 +246,3 @@ The following curated lists and skill aggregators from the [AI Coding & Dev Tool
 | [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | Comprehensive categorized list covering testing, automation, and development skills |
 | [lawvable/awesome-legal-skills](https://github.com/lawvable/awesome-legal-skills) | Curated agent skills for automating legal, compliance, and contract workflows |
 
----
-
-## Source
-
-Submodules were sourced from the [AI Coding & Dev Tools](https://github.com/stars/petergoldstein/lists/ai-coding-dev-tools) GitHub starred list.
