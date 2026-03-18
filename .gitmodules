@@ -49,3 +49,48 @@
 [submodule "gstack-skills"]
 	path = gstack-skills
 	url = https://github.com/garrytan/gstack.git
+[submodule "health-skillz"]
+	path = health-skillz
+	url = https://github.com/jmandel/health-skillz
+[submodule "request-my-ehi-skill"]
+	path = request-my-ehi-skill
+	url = https://github.com/jmandel/request-my-ehi
+[submodule "rcm-skills"]
+	path = rcm-skills
+	url = https://github.com/davidjelinekk/rcm-skills
+[submodule "hl7-healthcare-skill"]
+	path = hl7-healthcare-skill
+	url = https://github.com/AleDeclerk/hl7-healthcare
+[submodule "tuva-connector-skill"]
+	path = tuva-connector-skill
+	url = https://github.com/KeywellAI/tuva-connector
+[submodule "journalism-skills"]
+	path = journalism-skills
+	url = https://github.com/jamditis/claude-skills-journalism
+[submodule "generative-media-skills"]
+	path = generative-media-skills
+	url = https://github.com/SamurAIGPT/Generative-Media-Skills
+[submodule "head-of-content-skill"]
+	path = head-of-content-skill
+	url = https://github.com/bradautomates/head-of-content
+[submodule "finance-skills"]
+	path = finance-skills
+	url = https://github.com/JoelLewis/finance_skills
+[submodule "excel-analyst-pro-skill"]
+	path = excel-analyst-pro-skill
+	url = https://github.com/jeremylongshore/excel-analyst-pro
+[submodule "clarity-finance-skill"]
+	path = clarity-finance-skill
+	url = https://github.com/cooragent/ClarityFinance
+[submodule "legal-skill"]
+	path = legal-skill
+	url = https://github.com/evolsb/claude-legal-skill
+[submodule "legal-assistant-skills"]
+	path = legal-assistant-skills
+	url = https://github.com/zh-xx/legal-assistant-skills
+[submodule "lpm-skills"]
+	path = lpm-skills
+	url = https://github.com/legalopsconsulting/lpm-skills
+[submodule "deep-research-skill"]
+	path = deep-research-skill
+	url = https://github.com/standardhuman/deep-research-skill

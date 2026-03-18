@@ -4,6 +4,41 @@ A curated collection of Claude Code / Claude Desktop skill repositories, organiz
 
 Each submodule is a repository containing `SKILL.md` files (or a `skills/` directory of them) conforming to the Claude skills specification.
 
+---
+
+## Industry Verticals
+
+Quick-reference index for enterprise users. Each skill links to its full entry in the Submodules tables below.
+
+### Media & Journalism
+- **[journalism-skills](#media--content)** — Structured workflows for investigative reporting, fact-checking, and editorial production
+- **[generative-media-skills](#media--content)** — AI-assisted media generation for images, audio, and video content pipelines
+- **[head-of-content-skill](#media--content)** — Strategic content planning, editorial calendar management, and team coordination
+- **[marketing-skills](#marketing)** — CRO, copywriting, SEO audit, and marketing campaign skills
+- **[visualise-skill](#ui--design)** — Generate visual diagrams and data visualizations from text descriptions
+
+### Health Information Services
+- **[health-skillz](#health--clinical-data)** — Clinical data workflows and health information management skills
+- **[request-my-ehi-skill](#health--clinical-data)** — Automates patient requests for electronic health information under HIPAA/21st Century Cures Act
+- **[rcm-skills](#health--clinical-data)** — Revenue cycle management skills for healthcare billing and claims workflows
+- **[hl7-healthcare-skill](#health--clinical-data)** — HL7 FHIR parsing, mapping, and healthcare interoperability skills
+- **[tuva-connector-skill](#health--clinical-data)** — Connects claims and clinical data to the Tuva open-source health data platform
+
+### Transportation & Logistics
+*No dedicated submodule yet — these cross-cutting skills are the best current options:*
+- **[deep-research-skill](#research--intelligence)** — Deep multi-source research for regulatory and market intelligence
+- **[alirezarezvani-claude-skills](#large-multi-domain-collections)** — Includes regulatory/compliance personas applicable to transportation
+- **[gstack-skills](#large-multi-domain-collections)** — Multi-specialist ops workflows (plan, review, QA, ship, retro) adaptable to logistics operations
+
+### Financial Services
+- **[finance-skills](#finance--investment)** — Financial modeling, portfolio analysis, and investment research skills
+- **[excel-analyst-pro-skill](#finance--investment)** — Advanced Excel analysis with financial modeling and data transformation
+- **[clarity-finance-skill](#finance--investment)** — Personal and corporate finance clarity: budgeting, forecasting, and reporting
+- **[lpm-skills](#legal--compliance)** — Legal project management skills for matter budgeting and outside counsel coordination
+- **[legal-skill](#legal--compliance)** — Contract review, legal research, and compliance analysis skills
+
+---
+
 ## Submodules
 
 ### Document & File Creation
@@ -35,6 +70,41 @@ Each submodule is a repository containing `SKILL.md` files (or a `skills/` direc
 | Submodule folder | Repo | Description |
 |-----------------|------|-------------|
 | `marketing-skills` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Marketing skills (CRO, copywriting, SEO audit, and more) |
+
+### Media & Content
+| Submodule folder | Repo | Description |
+|-----------------|------|-------------|
+| `journalism-skills` | [jamditis/claude-skills-journalism](https://github.com/jamditis/claude-skills-journalism) | Structured workflows for investigative reporting, fact-checking, and editorial production |
+| `generative-media-skills` | [SamurAIGPT/Generative-Media-Skills](https://github.com/SamurAIGPT/Generative-Media-Skills) | AI-assisted media generation for images, audio, and video content pipelines |
+| `head-of-content-skill` | [bradautomates/head-of-content](https://github.com/bradautomates/head-of-content) | Strategic content planning, editorial calendar management, and team coordination |
+
+### Health & Clinical Data
+| Submodule folder | Repo | Description |
+|-----------------|------|-------------|
+| `health-skillz` | [jmandel/health-skillz](https://github.com/jmandel/health-skillz) | Clinical data workflows and health information management skills |
+| `request-my-ehi-skill` | [jmandel/request-my-ehi](https://github.com/jmandel/request-my-ehi) | Automates patient requests for electronic health information under HIPAA/21st Century Cures Act |
+| `rcm-skills` | [davidjelinekk/rcm-skills](https://github.com/davidjelinekk/rcm-skills) | Revenue cycle management skills for healthcare billing and claims workflows |
+| `hl7-healthcare-skill` | [AleDeclerk/hl7-healthcare](https://github.com/AleDeclerk/hl7-healthcare) | HL7 FHIR parsing, mapping, and healthcare interoperability skills |
+| `tuva-connector-skill` | [KeywellAI/tuva-connector](https://github.com/KeywellAI/tuva-connector) | Connects claims and clinical data to the Tuva open-source health data platform |
+
+### Finance & Investment
+| Submodule folder | Repo | Description |
+|-----------------|------|-------------|
+| `finance-skills` | [JoelLewis/finance_skills](https://github.com/JoelLewis/finance_skills) | Financial modeling, portfolio analysis, and investment research skills |
+| `excel-analyst-pro-skill` | [jeremylongshore/excel-analyst-pro](https://github.com/jeremylongshore/excel-analyst-pro) | Advanced Excel analysis with financial modeling and data transformation |
+| `clarity-finance-skill` | [cooragent/ClarityFinance](https://github.com/cooragent/ClarityFinance) | Personal and corporate finance clarity: budgeting, forecasting, and reporting |
+
+### Legal & Compliance
+| Submodule folder | Repo | Description |
+|-----------------|------|-------------|
+| `legal-skill` | [evolsb/claude-legal-skill](https://github.com/evolsb/claude-legal-skill) | Contract review, legal research, and compliance analysis skills |
+| `legal-assistant-skills` | [zh-xx/legal-assistant-skills](https://github.com/zh-xx/legal-assistant-skills) | Legal assistant skills for drafting, research, and document review |
+| `lpm-skills` | [legalopsconsulting/lpm-skills](https://github.com/legalopsconsulting/lpm-skills) | Legal project management skills for matter budgeting and outside counsel coordination |
+
+### Research & Intelligence
+| Submodule folder | Repo | Description |
+|-----------------|------|-------------|
+| `deep-research-skill` | [standardhuman/deep-research-skill](https://github.com/standardhuman/deep-research-skill) | Deep multi-source research for regulatory, market, and competitive intelligence |
 
 ### Productivity & Knowledge
 | Submodule folder | Repo | Description |
@@ -117,6 +187,8 @@ The following curated lists and skill aggregators from the [AI Coding & Dev Tool
 | [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | Curated index of community-built Claude agent skills |
 | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | Curated list of Claude Code subagent definitions |
 | [jackculpan/claude-skills-curated](https://github.com/jackculpan/claude-skills-curated) | Hand-picked collection of Claude skills across domains |
+| [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | Comprehensive categorized list covering testing, automation, and development skills |
+| [lawvable/awesome-legal-skills](https://github.com/lawvable/awesome-legal-skills) | Curated agent skills for automating legal, compliance, and contract workflows |
 
 ---
 
