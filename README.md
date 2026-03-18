@@ -79,14 +79,14 @@ For full details, see the [ChatGPT skills documentation](https://help.openai.com
 Quick-reference index for enterprise users. Each skill links to its full entry in the Submodules tables below.
 
 ### Media & Journalism
-- **[journalism-skills](#media--content)** — Structured workflows for investigative reporting, fact-checking, and editorial production
+- 👉 **Start here:** [journalism-skills](#media--content) — Structured workflows for investigative reporting, fact-checking, and editorial production
 - **[generative-media-skills](#media--content)** — AI-assisted media generation for images, audio, and video content pipelines
 - **[head-of-content-skill](#media--content)** — Strategic content planning, editorial calendar management, and team coordination
 - **[marketing-skills](#marketing)** — CRO, copywriting, SEO audit, and marketing campaign skills
 - **[visualise-skill](#ui--design)** — Generate visual diagrams and data visualizations from text descriptions
 
 ### Health Information Services
-- **[health-skillz](#health--clinical-data)** — Clinical data workflows and health information management skills
+- 👉 **Start here:** [health-skillz](#health--clinical-data) — Clinical data workflows and health information management skills
 - **[request-my-ehi-skill](#health--clinical-data)** — Automates patient requests for electronic health information under HIPAA/21st Century Cures Act
 - **[rcm-skills](#health--clinical-data)** — Revenue cycle management skills for healthcare billing and claims workflows
 - **[hl7-healthcare-skill](#health--clinical-data)** — HL7 FHIR parsing, mapping, and healthcare interoperability skills
@@ -99,7 +99,7 @@ Quick-reference index for enterprise users. Each skill links to its full entry i
 - **[gstack-skills](#large-multi-domain-collections)** — Multi-specialist ops workflows (plan, review, QA, ship, retro) adaptable to logistics operations
 
 ### Financial Services
-- **[finance-skills](#finance--investment)** — Financial modeling, portfolio analysis, and investment research skills
+- 👉 **Start here:** [finance-skills](#finance--investment) — Financial modeling, portfolio analysis, and investment research skills
 - **[excel-analyst-pro-skill](#finance--investment)** — Advanced Excel analysis with financial modeling and data transformation
 - **[clarity-finance-skill](#finance--investment)** — Personal and corporate finance clarity: budgeting, forecasting, and reporting
 - **[lpm-skills](#legal--compliance)** — Legal project management skills for matter budgeting and outside counsel coordination
@@ -108,6 +108,8 @@ Quick-reference index for enterprise users. Each skill links to its full entry i
 ---
 
 ## Submodules
+
+_Skills in this collection follow the open SKILL.md standard and are broadly compatible with Claude (Code and Desktop), ChatGPT Enterprise, Cursor, Codex, and other AI tools that support the format. Installation paths vary by tool — see the [Installing Skills](#installing-skills) section above for details._
 
 ### Document & File Creation
 | Submodule folder | Repo | Description |
@@ -246,3 +248,14 @@ The following curated lists and skill aggregators from the [AI Coding & Dev Tool
 | [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | Comprehensive categorized list covering testing, automation, and development skills |
 | [lawvable/awesome-legal-skills](https://github.com/lawvable/awesome-legal-skills) | Curated agent skills for automating legal, compliance, and contract workflows |
 
+---
+
+## Internal Resources
+
+For broader guidance on AI tools and their use at Hearst, visit the internal AI hub at http://genai.hearst.com.
+
+---
+
+## Contributing
+
+Have a skill to suggest or a Hearst-specific use case to discuss? Reach out to Peter Goldstein (peter.goldstein@hearst.com) via Microsoft Teams or email.
