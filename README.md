@@ -1,8 +1,38 @@
 # Claude Skills Collection
 
-A curated collection of Claude Code / Claude Desktop skill repositories, organized as git submodules for easy management and updates.
+This is a curated library of **skills** — add-ons that extend what Claude can do — collected for use by Hearst employees and teams across the company's subsidiaries. Skills give Claude specialized knowledge and structured workflows for specific tasks: drafting contracts, analyzing financial data, producing editorial content, working with health records, and much more.
 
-Each submodule is a repository containing `SKILL.md` files (or a `skills/` directory of them) conforming to the Claude skills specification.
+## What is a skill?
+
+A skill is a set of instructions you install into your Claude tool that teaches it how to handle a particular type of work. Once installed, you can invoke a skill by name in a conversation and Claude will follow its specialized workflow. Skills are community-built and open-source; this repo collects the ones most likely to be useful across Hearst's business units.
+
+## Navigating this README
+
+**If you know your business area**, start with the [Industry Verticals](#industry-verticals) section just below — it groups the most relevant skills by domain (Media & Journalism, Health Information Services, Financial Services, etc.) so you can quickly find what fits your team.
+
+**If you want to browse everything**, the [Submodules](#submodules) section has the full catalog organized by functional category, with a one-line description of each skill collection.
+
+## Installing skills on your computer
+
+Once you have this repository cloned locally, installing a skill takes one command. Copy the skill folder you want into Claude's skills directory:
+
+```bash
+# Claude Code (terminal / IDE)
+cp -r <submodule-folder>/<skill-name> ~/.claude/skills/
+
+# Claude Desktop (macOS)
+cp -r <submodule-folder>/<skill-name> ~/Library/Application\ Support/Claude/skills/
+```
+
+For example, to install the `journalism` skill from the `journalism-skills` collection:
+
+```bash
+cp -r journalism-skills/journalism ~/.claude/skills/
+```
+
+Some submodules contain a single skill at their root (no subfolder needed) — for those, copy the whole submodule folder. Check each submodule's own README if you're unsure of the folder structure.
+
+After copying, restart Claude or reload skills for the change to take effect. For the full official guide, see the [Claude skills documentation](https://docs.claude.com).
 
 ---
 
@@ -162,18 +192,6 @@ git submodule update --remote --merge
 git add .
 git commit -m "Update submodules to latest"
 ```
-
-### Installing a skill
-
-Once cloned, copy the skill folder you want into Claude's skills directory:
-
-```bash
-cp -r anthropics-skills/docx ~/.claude/skills/
-```
-
-For repos with many skills (like `alirezarezvani-claude-skills` or `superpowers-skills`), check the repo's own README to find the specific skill folder you want before copying. For single-skill repos like `homeassistant-skill`, the SKILL.md is at the root — copy the whole submodule folder.
-
-For full documentation on installing and using skills, see the [Claude skills documentation](https://docs.claude.com).
 
 ---
 
