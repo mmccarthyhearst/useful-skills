@@ -135,6 +135,7 @@ _Skills in this collection follow the open SKILL.md standard and are broadly com
 | `agent-skills-context-engineering` | [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | Skills for context engineering and multi-agent patterns |
 | `model-hierarchy-skill` | [zscole/model-hierarchy-skill](https://github.com/zscole/model-hierarchy-skill) | Skill for model hierarchy and orchestration |
 | `superpowers-skills` | [obra/superpowers](https://github.com/obra/superpowers) | General-purpose agent skills collection — see repo README for full skill list |
+| `evals-skills` | [hamelsmu/evals-skills](https://github.com/hamelsmu/evals-skills) | Skills for AI evaluation workflows: error analysis, RAG evaluation, synthetic data generation, judge prompts, and more |
 
 ### Marketing
 | Submodule folder | Repo | Description |

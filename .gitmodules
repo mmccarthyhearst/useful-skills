@@ -94,3 +94,6 @@
 [submodule "deep-research-skill"]
 	path = deep-research-skill
 	url = https://github.com/standardhuman/deep-research-skill
+[submodule "evals-skills"]
+	path = evals-skills
+	url = https://github.com/hamelsmu/evals-skills
