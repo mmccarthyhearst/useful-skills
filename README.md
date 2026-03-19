@@ -172,6 +172,7 @@ _Skills in this collection follow the open SKILL.md standard and are broadly com
 | `legal-skill` | [evolsb/claude-legal-skill](https://github.com/evolsb/claude-legal-skill) | Contract review, legal research, and compliance analysis skills |
 | `legal-assistant-skills` | [zh-xx/legal-assistant-skills](https://github.com/zh-xx/legal-assistant-skills) | Legal assistant skills for drafting, research, and document review |
 | `lpm-skills` | [legalopsconsulting/lpm-skills](https://github.com/legalopsconsulting/lpm-skills) | Legal project management skills for matter budgeting and outside counsel coordination |
+| `terminalskills-skills` | [TerminalSkills/skills](https://github.com/TerminalSkills/skills) | Large multi-domain skill library; compliance-relevant skills: `soc2-compliance`, `hipaa-compliance`, `pci-dss-compliance`, `gdpr-compliance`, `ccpa-compliance`, `sox`, `security-audit`, `audit-logging` |
 
 ### Research & Intelligence
 | Submodule folder | Repo | Description |

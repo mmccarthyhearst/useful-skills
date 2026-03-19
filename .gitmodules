@@ -103,3 +103,6 @@
 [submodule "frontend-slides-skill"]
 	path = frontend-slides-skill
 	url = https://github.com/zarazhangrui/frontend-slides
+[submodule "terminalskills-skills"]
+	path = terminalskills-skills
+	url = https://github.com/TerminalSkills/skills
