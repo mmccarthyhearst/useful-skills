@@ -100,3 +100,6 @@
 [submodule "stop-slop-skill"]
 	path = stop-slop-skill
 	url = https://github.com/hardikpandya/stop-slop
+[submodule "frontend-slides-skill"]
+	path = frontend-slides-skill
+	url = https://github.com/zarazhangrui/frontend-slides

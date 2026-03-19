@@ -189,6 +189,7 @@ _Skills in this collection follow the open SKILL.md standard and are broadly com
 |-----------------|------|-------------|
 | `ui-skills` | [ibelick/ui-skills](https://github.com/ibelick/ui-skills) | UI-focused skills (accessibility, metadata, motion performance) |
 | `visualise-skill` | [bentossell/visualise](https://github.com/bentossell/visualise) | Skill for generating visual diagrams and visualizations |
+| `frontend-slides-skill` | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Creates zero-dependency, animation-rich HTML presentations from scratch or by converting PPTX files; includes style presets, viewport rules, and inline editing |
 
 ### Home & Integrations
 | Submodule folder | Repo | Description |
