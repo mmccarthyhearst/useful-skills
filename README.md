@@ -128,6 +128,7 @@ _Skills in this collection follow the open SKILL.md standard and are broadly com
 | `dimillian-skills` | [Dimillian/Skills](https://github.com/Dimillian/Skills) | Swift/SwiftUI-focused skills (iOS debugging, SPM, performance) |
 | `xcode-build-skill` | [pzep1/xcode-build-skill](https://github.com/pzep1/xcode-build-skill) | Skill for building iOS/macOS projects with Xcode CLI |
 | `destructive-command-guard-skill` | [Dicklesworthstone/destructive_command_guard](https://github.com/Dicklesworthstone/destructive_command_guard) | Safety skill guarding against destructive shell commands |
+| `api2cli-skill` | [alexknowshtml/api2cli](https://github.com/alexknowshtml/api2cli) | Turns any API (docs page, live URL, or network capture) into a dual-mode Commander.js CLI and a ready-to-use SKILL.md — so Claude can drive the API in future sessions without reading source code |
 
 ### AI & Agents
 | Submodule folder | Repo | Description |

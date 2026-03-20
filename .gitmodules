@@ -109,3 +109,6 @@
 [submodule "make-interfaces-feel-better-skill"]
 	path = make-interfaces-feel-better-skill
 	url = https://github.com/jakubkrehel/make-interfaces-feel-better.git
+[submodule "api2cli-skill"]
+	path = api2cli-skill
+	url = https://github.com/alexknowshtml/api2cli.git
