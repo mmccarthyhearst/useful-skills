@@ -1,0 +1,49 @@
+{
+  "_instructions": "Copy this file, rename it to your-name.json, and fill in your details. Only rep_name, email, dma, and verticals are required — everything else is optional and has sensible defaults.",
+
+  "rep_name": "Jane Smith",
+  "email": "jane.smith@hearst.com",
+  "dma": "Hartford-New Haven, CT",
+
+  "verticals": [
+    "auto dealers",
+    "restaurants",
+    "home services",
+    "healthcare",
+    "legal"
+  ],
+
+  "leads_per_run": 8,
+
+  "exclude": [
+    "businesses already in CRM or previously contacted — add names here"
+  ],
+
+  "sourcing_angles": {
+    "_instructions": "Optional. Define HOW leads are found within each vertical. If omitted, Dawn Patrol uses default search patterns for all verticals.",
+    "auto dealers": {
+      "signals": ["running paid ads but weak organic", "no video walkthroughs", "poor Google reviews management"],
+      "search_hints": ["luxury auto dealer", "pre-owned dealer expanding"],
+      "min_size": "20+ employees"
+    },
+    "restaurants": {
+      "signals": ["new opening 2025-2026", "active on Instagram but no website", "no online ordering"],
+      "search_hints": ["fine dining", "restaurant group", "farm to table"],
+      "min_size": "10+ employees"
+    }
+  },
+
+  "priority_signals": [
+    "recently opened or expanding",
+    "hiring (growth = budget)",
+    "competitors outranking them",
+    "active on social but invisible on search"
+  ],
+
+  "avoid": {
+    "business_types": ["national chains", "franchises"],
+    "signals": ["already advertising with Hearst", "under 5 employees"]
+  },
+
+  "notes": "Free-text fallback for anything not covered above. e.g., 'I cover the shoreline towns, skip inland' or 'Focus on businesses with events/catering revenue'"
+}

@@ -1,0 +1,10 @@
+# Dawn Patrol runtime output (generated briefings)
+skills/dawn-patrol/references/output/*.html
+
+# Personal rep configs (keep only the template)
+skills/dawn-patrol/references/rep-configs/*.json
+!skills/dawn-patrol/references/rep-configs/_template.json
+
+# Plugin cache
+.mcpb-cache/
+.claude-plugin/

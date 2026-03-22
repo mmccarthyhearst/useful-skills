@@ -1,0 +1,72 @@
+{
+  "title": "Generative Engine Optimization \u2013 Adaptive Tactics Library",
+  "source": "Hearst Newspapers",
+  "categories": [
+    {
+      "category": "Generative Content Optimization",
+      "focus": "AI Focused Content Optimization",
+      "tactics": [
+        {
+          "name": "AI Answer Based Keyword Research",
+          "description": "Use AI to identify long-tail and conversational keywords commonly used in voice and typed queries."
+        },
+        {
+          "name": "Enhanced Content Expansion",
+          "description": "AI-driven suggestions to enrich existing content with depth, synonyms, and related topics."
+        },
+        {
+          "name": "Content Growth Development",
+          "description": "Scalable strategy to add topical authority and increase indexed pages using AI planning."
+        },
+        {
+          "name": "FAQ Page Development",
+          "description": "Generate structured FAQs based on user search intent and common queries."
+        },
+        {
+          "name": "Adaptive Blogging",
+          "description": "Dynamic blog generation tailored to search trends and local relevance."
+        }
+      ]
+    },
+    {
+      "category": "Generative Data Structuring",
+      "focus": "AI Focused Content Structuring",
+      "tactics": [
+        {
+          "name": "Content Structure Optimization",
+          "description": "Organize headings, paragraphs, and lists for better readability and SEO crawling."
+        },
+        {
+          "name": "Conversational Based Optimization",
+          "description": "Reframe copy to match natural language patterns aligned with AI-driven query formats."
+        },
+        {
+          "name": "Voice Search Optimization",
+          "description": "Structure content to mirror spoken language and answer quick queries."
+        },
+        {
+          "name": "Featured/Structured Snippet Optimization",
+          "description": "Refine content to appear in featured boxes (position zero) with AI-driven format alignment."
+        }
+      ]
+    },
+    {
+      "category": "Advanced Schema Markup",
+      "focus": "Increased AI Accessibility",
+      "tactics": [
+        {
+          "name": "Valuable Schema Types",
+          "description": "Use structured data to improve search engine parsing, visibility, and AI accessibility.",
+          "types": [
+            "FAQ",
+            "Reviews",
+            "Product / Service",
+            "Events",
+            "Local Business",
+            "How to"
+          ]
+        }
+      ]
+    }
+  ]
+}

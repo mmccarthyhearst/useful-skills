@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "1.0",
+  "lastUpdated": "2026-03-14",
+  "description": "Video ad intelligence source definitions, search patterns, and scoring weights. All sources are free and publicly accessible.",
+
+  "sources": [
+    {
+      "name": "Google Ads Transparency Center",
+      "tier": 1,
+      "url": "https://adstransparency.google.com",
+      "searchPatterns": [
+        "[business] site:adstransparency.google.com",
+        "[business] Google Ads Transparency Center"
+      ],
+      "reveals": "All ads running across Google properties including YouTube video, display, and search",
+      "videoSignal": "YouTube pre-roll, bumper ads, in-stream video",
+      "signalWeight": 5,
+      "notes": "Single best free source for confirming paid video spend. Shows ad creative, format, and recency."
+    },
+    {
+      "name": "Meta Ad Library",
+      "tier": 1,
+      "url": "https://www.facebook.com/ads/library",
+      "searchPatterns": [
+        "[business] site:facebook.com/ads/library",
+        "[business] Facebook video ad [year]",
+        "[business] Instagram video ad [year]"
+      ],
+      "reveals": "Active ads on Facebook and Instagram, including video, carousel, and stories formats",
+      "videoSignal": "In-feed video ads, Stories video, Reels ads",
+      "signalWeight": 4,
+      "notes": "Video ads on Meta confirm creative assets exist AND budget is allocated to video."
+    },
+    {
+      "name": "iSpot.tv",
+      "tier": 1,
+      "url": "https://www.ispot.tv",
+      "searchPatterns": [
+        "[business] site:ispot.tv",
+        "[business] ispot TV commercial",
+        "[business] TV ad [year] ispot"
+      ],
+      "reveals": "Broadcast/linear TV ad airings, creative content, estimated spend ranges, networks, dayparts",
+      "videoSignal": "Confirmed broadcast TV ad spend",
+      "signalWeight": 5,
+      "notes": "Strongest signal for traditional video budget. If on iSpot, they're a prime OTT cross-sell target."
+    },
+    {
+      "name": "YouTube Direct",
+      "tier": 2,
+      "url": "https://www.youtube.com",
+      "searchPatterns": [
+        "\"[business]\" commercial OR ad OR spot site:youtube.com",
+        "\"[business]\" TV ad [DMA city] site:youtube.com",
+        "[business] [vertical] commercial"
+      ],
+      "reveals": "Self-uploaded TV spots, agency reels, promotional videos, channel activity",
+      "videoSignal": "Produced video content (may or may not be running as paid ads)",
+      "signalWeight": 3,
+      "notes": "Distinguish between paid YouTube ads (found via Transparency Center) and organic uploads. Organic uploads still signal production-readiness."
+    },
+    {
+      "name": "Local Broadcast Stations",
+      "tier": 2,
+      "url": "dynamic — search for stations per DMA at runtime",
+      "searchPatterns": [
+        "local TV stations [DMA name]",
+        "\"[business]\" site:[station-domain]",
+        "\"[business]\" \"[DMA city]\" TV commercial OR TV ad OR sponsor OR \"as seen on\"",
+        "\"[business]\" \"[DMA city]\" broadcast advertising"
+      ],
+      "reveals": "Local TV sponsorships, advertising partnerships, on-air mentions",
+      "videoSignal": "Local broadcast TV ad spend — confirmed or inferred",
+      "signalWeight": 4,
+      "notes": "Always discover station domains dynamically. Major network affiliates (ABC, NBC, CBS, FOX) are the priority."
+    },
+    {
+      "name": "Competitor OTT/CTV Platforms",
+      "tier": 2,
+      "url": "multiple",
+      "searchPatterns": [
+        "\"[business]\" advertising OR ad OR sponsor Hulu OR Roku OR Peacock OR Tubi OR Pluto OR Paramount",
+        "\"[business]\" OTT OR CTV OR \"connected TV\" OR \"streaming ad\"",
+        "\"[business]\" [vertical] streaming advertising [DMA city]"
+      ],
+      "reveals": "Whether the business is already buying OTT/CTV from a competitor platform",
+      "videoSignal": "Active OTT/CTV spend with a competitor",
+      "signalWeight": 5,
+      "notes": "HIGHEST value finding. They're already in the OTT game — Hearst just needs to win the share."
+    },
+    {
+      "name": "On-Site Video / Pre-Roll",
+      "tier": 2,
+      "url": "business website",
+      "searchPatterns": [
+        "\"[business]\" pre-roll OR \"video ad\" OR \"sponsored video\"",
+        "site:[business-domain] video"
+      ],
+      "reveals": "Video content on their own website — homepage video, product videos, video gallery",
+      "videoSignal": "Production investment in video, potential for paid distribution",
+      "signalWeight": 2,
+      "notes": "Low direct signal for ad spend, but high signal for production-readiness."
+    },
+    {
+      "name": "Social Video Activity",
+      "tier": 2,
+      "url": "multiple",
+      "searchPatterns": [
+        "\"[business]\" video site:instagram.com OR site:tiktok.com",
+        "\"[business]\" reels OR TikTok OR \"video content\""
+      ],
+      "reveals": "Organic video content production cadence, quality level, platform focus",
+      "videoSignal": "Active video content creation (organic, not necessarily paid)",
+      "signalWeight": 2,
+      "notes": "Active social video creators are education opportunities — they believe in video but may not know about paid CTV/OTT."
+    },
+    {
+      "name": "Trade Press / Industry",
+      "tier": 3,
+      "url": "multiple",
+      "searchPatterns": [
+        "\"[business]\" \"ad spend\" OR \"media buy\" OR \"advertising budget\" OR \"media plan\"",
+        "\"[business]\" AdAge OR MediaPost OR Broadcasting OR Adweek",
+        "\"[business]\" \"advertising campaign\" [year]"
+      ],
+      "reveals": "Trade press mentions of ad campaigns, media buys, agency relationships",
+      "videoSignal": "Industry-reported advertising activity",
+      "signalWeight": 3,
+      "notes": "Only worth checking for larger advertisers (regional/national chains, multi-location businesses)."
+    }
+  ],
+
+  "videoProfiles": [
+    {
+      "name": "Active Video Buyer",
+      "definition": "Confirmed spend on 2+ video channels (TV, YouTube, OTT, social video ads)",
+      "minSignals": 2,
+      "minTotalWeight": 8,
+      "anyscreenAngle": "extend_reach",
+      "recommendedPackage": "Elevate",
+      "pitchFramework": "You're already investing in video across multiple channels — AnyScreen consolidates your streaming reach across 116 premium channels with household-level frequency management."
+    },
+    {
+      "name": "Broadcast-Only",
+      "definition": "Running linear/broadcast TV but no streaming presence detected",
+      "requiredSignals": ["iSpot.tv", "Local Broadcast Stations"],
+      "absentSignals": ["Competitor OTT/CTV Platforms"],
+      "anyscreenAngle": "cord_cutter_extension",
+      "recommendedPackage": "ReachPlus",
+      "pitchFramework": "Your TV spots are performing — AnyScreen puts that same creative in front of the cord-cutters and streamers your broadcast buy can't reach, with retargeting to drive action."
+    },
+    {
+      "name": "Digital Video Only",
+      "definition": "Running YouTube/Meta video ads but no TV or OTT detected",
+      "requiredSignals": ["Google Ads Transparency Center", "Meta Ad Library"],
+      "absentSignals": ["iSpot.tv", "Local Broadcast Stations", "Competitor OTT/CTV Platforms"],
+      "anyscreenAngle": "big_screen_upgrade",
+      "recommendedPackage": "Reach",
+      "pitchFramework": "You've proven video works for you on digital — CTV delivers that same impact on the big screen, in a brand-safe, living-room environment across 242 premium channels."
+    },
+    {
+      "name": "Production-Ready",
+      "definition": "Has video content (website, YouTube channel, social) but no detected paid video distribution",
+      "requiredSignals": ["YouTube Direct", "On-Site Video / Pre-Roll", "Social Video Activity"],
+      "absentSignals": ["Google Ads Transparency Center", "iSpot.tv"],
+      "anyscreenAngle": "activate_existing_assets",
+      "recommendedPackage": "Reach",
+      "pitchFramework": "You've already invested in great video content — AnyScreen gets it in front of targeted households across 242+ premium streaming channels starting at $32 CPM."
+    },
+    {
+      "name": "No Video Detected",
+      "definition": "No video ad activity found across any source",
+      "minSignals": 0,
+      "anyscreenAngle": "not_recommended_lead_with_other",
+      "recommendedPackage": null,
+      "pitchFramework": "Not an ideal AnyScreen-first target. Consider leading with SEO, display, or social — then upsell to video once they see results and have creative produced."
+    }
+  ],
+
+  "commitmentLevels": [
+    {
+      "level": "Heavy",
+      "definition": "Broadcast TV + digital video + likely OTT/CTV",
+      "estimatedAnnualSpend": "$50K+",
+      "minTotalWeight": 12,
+      "implication": "Serious video advertiser. Lead with premium positioning and competitive displacement."
+    },
+    {
+      "level": "Moderate",
+      "definition": "Active on 1-2 paid video channels",
+      "estimatedAnnualSpend": "$10K-$50K",
+      "minTotalWeight": 6,
+      "implication": "Video believer with room to grow. Educate on CTV reach and brand safety advantages."
+    },
+    {
+      "level": "Light",
+      "definition": "Occasional video, mostly organic or minimal paid",
+      "estimatedAnnualSpend": "$1K-$10K",
+      "minTotalWeight": 2,
+      "implication": "Dipping toes in video. Position AnyScreen as an easy, managed entry point to premium video."
+    },
+    {
+      "level": "Production-Ready",
+      "definition": "Has video assets but no detected paid distribution",
+      "estimatedAnnualSpend": "Unknown — content investment only",
+      "minTotalWeight": 0,
+      "implication": "They've done the hard part (making the video). AnyScreen is the easy next step."
+    }
+  ]
+}

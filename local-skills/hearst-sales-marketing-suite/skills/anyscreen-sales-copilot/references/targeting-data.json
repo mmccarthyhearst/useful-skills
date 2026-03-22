@@ -1,0 +1,146 @@
+import json
+
+# Combine both parts into one comprehensive structured dictionary
+anyscreen_targeting_data = {
+    "Geotargeting": {
+        "Range": ["State", "DMA", "County", "Zip Code"]
+    },
+    "Demographics": {
+        "Age": [
+            "18–24", "18–34", "18–39", "18–40", "18–54", "18–64", "20–54", "21–24",
+            "21–49", "25–34", "25–39", "25–44", "25–54", "26–54", "35–44", "35–54",
+            "45–54", "45–64", "55–64", "55+", "65+", "85+"
+        ],
+        "Gender": ["Female", "Male"],
+        "Generation": ["Gen Z", "Gen Y / Millennials", "Gen X", "Baby Boomers"],
+        "Life Status": [
+            "Divorced", "Engaged / Getting Married", "Grandparents", "Single", "Married",
+            "Recently Married", "Moms", "Parents", "Expecting Parents", "First-Time Parent",
+            "Single Parent", "Retired", "Caregiver", "Pride Supporters"
+        ],
+        "Political": [
+            "Democrat", "Independent", "Republican", "Mild Republicans", "Conservative Leaning",
+            "On the Fence Liberal", "Likely Voter", "Primary Election Voter"
+        ],
+        "Race & Ethnicity": ["Black Culture", "Asian Culture", "Hispanic Culture"],
+        "Religion & Culture": [
+            "Christian TV/Audio Consumers", "Catholic TV/Audio Consumers",
+            "Religious", "Spanish Speakers"
+        ]
+    },
+    "Financial": {
+        "FICO Score": [
+            "<620", "621–640", "641–680", "681–700", "701–720", "721–740", "741–760",
+            "761–780", "781–800", "801–820", "821+",
+            "Fair (630–689)", "Good (690–719)", "Excellent (720–850)",
+            "Fair – Excellent (830+)", "Good – Excellent (860+)"
+        ],
+        "Household Income": [
+            "<$75k", "$80k–$99k", "$100k–$140k", "$150k–$199k", "$200k–$250k", "$250k+",
+            "High Net Worth ($1M+)"
+        ],
+        "Home Value": [
+            "<$100k", "$100k–$199k", "$200k–$300k", "$300k–$499k", "$500k–$749k",
+            "$750k–$999k", "$1M+"
+        ]
+    },
+    "Household Traits": {
+        "Household Composition": [
+            "Children in Household", "Elderly in Household", "Pet Enthusiast",
+            "Children (Aged 0–2)", "Children (Aged 0–12)", "Children (Aged 0–18)",
+            "Children (Aged 2–7)", "Children (Aged 2–11)", "Children (Aged 7–13)",
+            "Children (Aged 10–15)", "Children (Aged 14–17)", "Children (Aged 10–18)"
+        ]
+    },
+    "Homeownership & Housing Behavior": [
+        "First-Time Home Buyer", "Home/Apartment Renter", "Homeowner",
+        "Interest in Moving", "Interest in Selling Home", "In-Market for a House",
+        "Plans to Buy Second Home", "Home Built Before 2010", "Home Built Before 2000",
+        "Currently Has a Pool / Hot Tub / Spa"
+    ],
+    "Career & Education": {
+        "Education": [
+            "College Students", "High School Education", "Prospective College Students",
+            "Bachelor’s Degree", "Graduate Degree", "Has GED", "Internships",
+            "Vocational", "No College", "Some College", "Some High School"
+        ],
+        "Industry": [
+            "Construction", "Education", "Government", "Healthcare", "Service & Hospitality",
+            "Manufacturing", "Power and Energy", "Agriculture or Farming", "Information Technology"
+        ],
+        "Role": [
+            "Business Owner / Decision Maker", "C-Level Executive", "Commercial Property Owner",
+            "Employed Full-Time", "Employed Part-Time", "Entrepreneur", "Facilities Manager",
+            "Medical Doctor", "Property Owner", "Remote Worker", "Small Business Owner"
+        ],
+        "Occupation": [
+            "Blue Collar", "White Collar", "Accounting", "Business Professional", "Contractor",
+            "Finance Professional", "Healthcare", "Human Resources", "Insurance Agent or Broker",
+            "Interior Decorator", "Law Enforcement", "Licensed Electrician", "Machinists and Welders",
+            "Marketing", "Nutritionist or Dietician", "Pharmaceuticals", "Procurement", "Real Estate",
+            "Registered Nurse", "Social Worker", "Tailor / Seamstress", "Teacher / Educator"
+        ],
+        "Job Search": [
+            "Interest in Military", "Job Seekers", "Unemployed"
+        ]
+    },
+    "Auto": {
+        "Brand Owners": [
+            "Acura", "BMW", "Buick", "Chevrolet", "Chrysler", "Dodge", "Ford", "GMC", "Honda",
+            "Hyundai", "Infiniti", "Jeep", "KIA", "Lexus", "Lincoln", "Mercedes-Benz", "Subaru", "Toyota"
+        ],
+        "Type": [
+            "Domestic Auto Intender", "Foreign Auto Intender", "Luxury Auto Intender",
+            "RV Intender", "SUV Intender", "Truck Intender", "Electric Vehicle Owner"
+        ],
+        "General": [
+            "Auto Owner", "Auto Loan Intender", "Motorcycle Enthusiast", "Used Auto Intender",
+            "Active Auto Lease", "New Auto Intender"
+        ]
+    },
+    "Lifestyle & Interests": {
+        "Activity-Based Interests": [
+            "Boating Enthusiast", "Casino & Gambling Enthusiast", "Grilling / Outdoor Cooking Enthusiast",
+            "Gardening Enthusiast", "Hunting & Fishing Enthusiast", "Art Enthusiast",
+            "Camping Enthusiast", "Car Enthusiast", "Club and Nightlife Enthusiast", "Cooking Enthusiast",
+            "Dance or Ballet Enthusiast", "Festival Enthusiast", "Interior Design Enthusiast",
+            "Poker Enthusiast"
+        ],
+        "Entertainment & Media": [
+            "News Enthusiast", "Social Media User", "Social & Dating App User", "Tech Enthusiast",
+            "Live Event Enthusiast", "Theater Enthusiast", "Reality TV Enthusiast"
+        ],
+        "Health & Wellness": [
+            "Has Health Insurance", "Interest in Weight Loss", "Oral Care Shopper",
+            "Personal Care & Cosmetics Shopper", "Spa Goer", "Interested in Cosmetic Procedures / Treatments",
+            "Interest in Fitness", "CBD Enthusiast"
+        ],
+        "Dining": [
+            "Casual Restaurant Visitor", "Coffee Shop Visitor", "QSR Visitor",
+            "Upscale Restaurant Visitor", "Food Enthusiast"
+        ],
+        "Services": [
+            "Cable Subscriber", "Cord Cutter / Cord Never", "Financial Services Consumer",
+            "Legal Services Intender", "Shipping Services Consumer", "Tax Season Product Consumer"
+        ],
+        "Shopping": [
+            "Home Appliances Intender", "Back-to-School Shopper", "Beer / Wine / Liquor Shopper",
+            "Drugstore Shopper", "Furniture Intender", "Thrift / Bargain Shopper"
+        ],
+        "Sports": [
+            "Golfer", "NASCAR Enthusiast", "Pro Football Fan", "Ski Enthusiast",
+            "Sports Enthusiast", "Sports Fanatic", "Ski or Snowboard Enthusiast", "Olympics Enthusiast"
+        ],
+        "Travel": [
+            "Business Traveler", "Family Vacationer", "Frequent Traveler",
+            "Interest in Vacation Travel", "International Traveler"
+        ]
+    }
+}
+
+# Save the combined data into a single JSON file
+full_file_path = "/mnt/data/anyscreen_targeting_combined.json"
+with open(full_file_path, "w") as f:
+    json.dump(anyscreen_targeting_data, f, indent=2)
+
+full_file_path

@@ -84,6 +84,7 @@ Quick-reference index for enterprise users. Each skill links to its full entry i
 - **[head-of-content-skill](#media--content)** — Strategic content planning, editorial calendar management, and team coordination
 - **[marketing-skills](#marketing)** — CRO, copywriting, SEO audit, and marketing campaign skills
 - **[visualise-skill](#ui--design)** — Generate visual diagrams and data visualizations from text descriptions
+- **[hearst-sales-marketing-suite](#local-skills)** (local) — 19 chained sales and marketing skills for Hearst Newspapers reps covering the full deal lifecycle
 
 ### Health Information Services
 - 👉 **Start here:** [health-skillz](#health--clinical-data) — Clinical data workflows and health information management skills
@@ -214,6 +215,7 @@ Skills tracked directly in this repo (not submodules) live in `local-skills/`. E
 | Skill | Description |
 |-------|-------------|
 | [product-shaping](local-skills/product-shaping/SKILL.md) | Three-phase workflow for turning a product idea into a validated spec — problem framing, research, and shaping |
+| [hearst-sales-marketing-suite](local-skills/hearst-sales-marketing-suite/README.md) | 19-skill sales and marketing suite for Hearst reps — prospecting, call prep, discovery, campaign analysis, and closing. All skills chain together and use free web search instead of paid vendor APIs. |
 
 ---
 
