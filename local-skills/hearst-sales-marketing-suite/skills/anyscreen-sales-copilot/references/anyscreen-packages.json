@@ -1,0 +1,281 @@
+{
+  "schemaVersion": "1.1",
+  "lastUpdated": "2025-06-19",
+  "retargetingPolicy": {
+    "lookbackWindowDays": 30,
+    "platforms": [
+      "ott",
+      "video",
+      "display",
+      "social"
+    ],
+    "addOnCpm": 7.5,
+    "discountsAllowed": false,
+    "discountNote": "Additional discounts for retargeting CPMs require CRO approval.",
+    "packageEligibility": {
+      "Reach": false,
+      "ReachPlus": true,
+      "Elevate": true,
+      "Genres": true
+    },
+    "types": [
+      {
+        "name": "site",
+        "requiresPixel": true,
+        "configurationNote": "Advertiser must install Hearst web pixel snippet on site. Site retargeting is ideal for lower-funnel conversion or lead generation goals and enables precise audience segmentation based on website behavior."
+      },
+      {
+        "name": "creative",
+        "requiresPixel": false,
+        "configurationNote": "Targets users who have viewed an advertiser\u2019s commercial. No pixel needed. Creative retargeting is best for brand lift, incremental reach, and driving frequency across OTT/CTV inventory."
+      }
+    ],
+    "defaultRetargetingPct": 0.15,
+    "operationalNotes": [
+      "Retargeting is a distinct tactic and must be specified during campaign setup.",
+      "Campaigns using custom targeting or audience geographies below DMA level require Market Champion approval.",
+      "15% of the budget total will be allocated to retargeting."
+    ],
+    "recommendationRules": [
+      {
+        "name": "ConversionWithPixel",
+        "conditions": {
+          "objective": [
+            "conversion",
+            "leadGeneration"
+          ],
+          "pixelInstalled": true
+        },
+        "recommend": [
+          "site"
+        ]
+      },
+      {
+        "name": "AwarenessOrFrequency",
+        "conditions": {
+          "objective": [
+            "brandAwareness",
+            "frequency"
+          ]
+        },
+        "recommend": [
+          "creative"
+        ]
+      },
+      {
+        "name": "FullFunnelApproach",
+        "conditions": {
+          "objective": [
+            "fullFunnel"
+          ],
+          "pixelInstalled": true,
+          "retargetingBudgetPct": {
+            "gte": 0.15
+          }
+        },
+        "recommend": [
+          "site",
+          "creative"
+        ]
+      },
+      {
+        "name": "RapidLaunchNoPixel",
+        "conditions": {
+          "pixelInstalled": false,
+          "timeToLaunchDays": {
+            "lte": 7
+          }
+        },
+        "recommend": [
+          "creative"
+        ]
+      }
+    ],
+    "objectives": [
+      "conversion",
+      "leadGeneration",
+      "consideration",
+      "brandAwareness",
+      "frequency",
+      "fullFunnel"
+    ]
+  },
+  "frequencyCapPolicy": {
+    "defaultImpressionsPerDay": 6,
+    "unit": "impressionsPerHouseholdPerDay",
+    "customization": {
+      "allowedPackages": [
+        "Elevate",
+        "Genres"
+      ],
+      "requiresApproval": true,
+      "approvalNote": "Custom frequency caps beyond the default 6\u00d7/day require CRO approval."
+    }
+  },
+  "marketChampionReview": {
+    "mandatory": {
+      "monthlyBudgetUsd": 5000,
+      "geoGranularity": "belowDMA"
+    },
+    "note": "Campaigns with monthly spend \u2265 $5,000 or geo targeting below DMA level must go through Market Champion for approval. All other campaigns may optionally use this support."
+  },
+  "packages": [
+    {
+      "name": "Reach",
+      "pricing": {
+        "baseCpm": 32.0,
+        "currency": "USD",
+        "unit": "CPM"
+      },
+      "ctvPercent": 80,
+      "mdtPercent": 20,
+      "inventoryList": "242 Channels",
+      "geoTargeting": [
+        "zip",
+        "congressionalDistrict",
+        "dma",
+        "state",
+        "national"
+      ],
+      "audienceTargeting": [
+        "classicAudiences",
+        "anyscreenPersonas",
+        "customAudiences"
+      ],
+      "contentCustomization": {
+        "allowed": false,
+        "note": "No distribution customizations allowed."
+      },
+      "retargetingOptions": {
+        "available": false,
+        "supportedTypes": []
+      },
+      "siteAttribution": true,
+      "footfallAttribution": true,
+      "incrementalReach": true,
+      "frequencyCap": {
+        "default": 6,
+        "customizable": false
+      }
+    },
+    {
+      "name": "ReachPlus",
+      "pricing": {
+        "baseCpm": 34.0,
+        "currency": "USD",
+        "unit": "CPM"
+      },
+      "ctvPercent": 80,
+      "mdtPercent": 20,
+      "inventoryList": "242 Channels",
+      "geoTargeting": [
+        "zip",
+        "congressionalDistrict",
+        "dma",
+        "state",
+        "national"
+      ],
+      "audienceTargeting": [
+        "classicAudiences",
+        "anyscreenPersonas",
+        "customAudiences"
+      ],
+      "contentCustomization": {
+        "allowed": false,
+        "note": "No distribution customizations allowed."
+      },
+      "retargetingOptions": {
+        "available": true,
+        "addOnCpm": 7.5,
+        "supportedTypes": [
+          "site",
+          "creative"
+        ]
+      },
+      "siteAttribution": true,
+      "footfallAttribution": true,
+      "incrementalReach": true,
+      "frequencyCap": {
+        "default": 6,
+        "customizable": false
+      }
+    },
+    {
+      "name": "Elevate",
+      "pricing": {
+        "baseCpm": 40.0,
+        "currency": "USD",
+        "unit": "CPM"
+      },
+      "ctvPercent": 100,
+      "mdtPercent": 0,
+      "inventoryList": "116 Channels",
+      "geoTargeting": [
+        "zip",
+        "congressionalDistrict",
+        "dma",
+        "state",
+        "national"
+      ],
+      "audienceTargeting": [
+        "classicAudiences",
+        "anyscreenPersonas",
+        "customAudiences"
+      ],
+      "contentCustomization": {
+        "allowed": true
+      },
+      "retargetingOptions": {
+        "available": true,
+        "addOnCpm": 7.5,
+        "supportedTypes": [
+          "site",
+          "creative"
+        ]
+      },
+      "siteAttribution": true,
+      "footfallAttribution": true,
+      "incrementalReach": true,
+      "frequencyCap": {
+        "default": 6,
+        "customizable": true
+      }
+    },
+    {
+      "name": "Genres",
+      "pricing": {
+        "baseCpm": 37.0,
+        "currency": "USD",
+        "unit": "CPM"
+      },
+      "ctvPercent": 80,
+      "mdtPercent": null,
+      "inventoryList": "Varies",
+      "geoTargeting": [
+        "dma",
+        "state",
+        "national"
+      ],
+      "audienceTargeting": [],
+      "contentCustomization": {
+        "allowed": false,
+        "note": "No distribution customizations allowed."
+      },
+      "retargetingOptions": {
+        "available": true,
+        "addOnCpm": 7.5,
+        "supportedTypes": [
+          "site",
+          "creative"
+        ]
+      },
+      "siteAttribution": true,
+      "footfallAttribution": true,
+      "incrementalReach": true,
+      "frequencyCap": {
+        "default": 6,
+        "customizable": true
+      }
+    }
+  ]
+}

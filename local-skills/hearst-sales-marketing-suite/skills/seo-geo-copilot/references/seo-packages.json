@@ -1,0 +1,65 @@
+{
+  "title": "SEO with AI Tactics \u2013 Packages & Pricing",
+  "source": "Hearst Newspapers",
+  "packages": [
+    {
+      "level": "Basic",
+      "price_monthly_usd": 920,
+      "price_yearly_usd": 11040,
+      "features": {
+        "SEO": [
+          "Content Creation | Optimization",
+          "Search Commands & Linking",
+          "Campaign Launch & Strategy Calls",
+          "Google Business Profile Optimization (Basic)"
+        ],
+        "Reputation Management": [
+          "Listings Management",
+          "Review Response & Solicitation"
+        ]
+      }
+    },
+    {
+      "level": "Custom",
+      "price_monthly_usd": 1200,
+      "price_yearly_usd": 14400,
+      "features": {
+        "SEO": [
+          "Content Creation | Optimization",
+          "Search Commands & Linking",
+          "Campaign Launch & Strategy Calls",
+          "Google Business Profile Optimization (Enhanced)",
+          "Generative Engine Optimization"
+        ],
+        "Reputation Management": [
+          "Listings Management",
+          "Review Response & Solicitation",
+          "Testimonial Page Optimization"
+        ]
+      }
+    },
+    {
+      "level": "INVUE",
+      "price_monthly_usd": 3000,
+      "features": {
+        "SEO": [
+          "Includes all Custom features with potential enterprise enhancements"
+        ]
+      }
+    }
+  ],
+  "ai_tactics_summary": [
+    {
+      "name": "Enhanced Google Business Profile",
+      "description": "Includes improved descriptions, product highlights, media, social links, FAQ/Q&A, and chat features."
+    },
+    {
+      "name": "Generative Engine Optimization",
+      "description": "Applies generative AI for deeper keyword mapping, scalable content, and optimized structure."
+    },
+    {
+      "name": "Reputation Management",
+      "description": "Boosts EEAT (Experience, Expertise, Authoritativeness, Trustworthiness) with AI-enhanced listings, reviews, and testimonials."
+    }
+  ]
+}
